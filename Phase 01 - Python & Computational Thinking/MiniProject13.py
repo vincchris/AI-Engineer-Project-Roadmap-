@@ -11,6 +11,6 @@ while True:
     break
 
 if len(user_input):
-  print("=======================")
-  user_input = 
+  print("============= THE RESULT ==========")
+  user_input =
   print()
