@@ -14,5 +14,5 @@ while True:
 
 if len(user_input):
   print("============= THE RESULT ==========")
-  user_input =
+  user_input = print()
   print()
