@@ -12,7 +12,7 @@ while True:
   if user_input == "" or user_input.lower == "stop":
     break
 
-if len(user_input):
+if len(user_input) < 0:
   print("============= THE RESULT ==========")
   user_input = print()
   print()
