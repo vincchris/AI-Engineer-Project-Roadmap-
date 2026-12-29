@@ -32,7 +32,7 @@ while True:
 
   elif user_input == "2":
     print("======== Show Products =======")
-    print(product)
+    print(product.append())
 
   elif user_input == "6":
     print("Goodbye!")
