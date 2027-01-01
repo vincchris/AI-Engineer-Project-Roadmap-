@@ -34,6 +34,8 @@ while True:
     print("======== Show Products =======")
     print(product.append())
 
+  elif user_input == "3":
+
   elif user_input == "6":
     print("Goodbye!")
     break
